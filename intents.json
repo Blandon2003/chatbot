@@ -1,0 +1,274 @@
+{
+  "intents": [
+    {
+      "tag": "departments",
+      "patterns": ["List of departments", "What departments are there?", "Engineering branches", "Science courses", "Arts programs"],
+      "responses": ["We have departments like Computer Science, Mechanical, Electrical, Civil, Biotechnology, Management, etc."]
+    },
+    {
+      "tag": "semester",
+      "patterns": ["When does semester start?", "Academic calendar", "Semester dates", "When is odd semester?"],
+      "responses": ["Odd semester usually starts in July, even in January. Check the official academic calendar."]
+    },
+    {
+      "tag": "attendance",
+      "patterns": ["Minimum attendance required", "Attendance policy", "Shortage of attendance", "How much attendance needed?"],
+      "responses": ["Minimum 75% attendance is required for eligibility to appear in exams."]
+    },
+    {
+      "tag": "lab",
+      "patterns": ["Computer lab timings", "Lab facilities", "Access to labs", "Programming lab"],
+      "responses": ["Labs are open from 9 AM to 5 PM on weekdays. Access with student ID."]
+    },
+    {
+      "tag": "anti_ragging",
+      "patterns": ["Anti-ragging policy", "Ragging complaint", "Is ragging allowed?"],
+      "responses": ["Ragging is strictly prohibited. Report to anti-ragging cell immediately."]
+    },
+    {
+      "tag": "clubs",
+      "patterns": ["Student clubs", "Technical societies", "Cultural clubs", "Join clubs"],
+      "responses": ["We have IEEE, Robotics, Drama, Music, Dance clubs, and more!"]
+    },
+    {
+      "tag": "medical",
+      "patterns": ["Campus clinic", "Medical facilities", "Doctor available", "Health center"],
+      "responses": ["On-campus clinic with doctor available during college hours."]
+    },
+    {
+      "tag": "parking",
+      "patterns": ["Parking facility", "Student parking", "Bike/car parking"],
+      "responses": ["Dedicated parking for students and staff."]
+    },
+    {
+      "tag": "uniform",
+      "patterns": ["Dress code", "Is uniform compulsory?", "College uniform"],
+      "responses": ["Formal dress code; no uniform but decent attire required."]
+    },
+    {
+      "tag": "id_card",
+      "patterns": ["How to get ID card?", "Student ID", "Library card"],
+      "responses": ["Collect from admin office after admission confirmation."]
+    },
+    {
+      "tag": "syllabus",
+      "patterns": ["Download syllabus", "Course syllabus", "Subject syllabus"],
+      "responses": ["Syllabus available on the university website under academics."]
+    },
+    {
+      "tag": "notes",
+      "patterns": ["Study materials", "Lecture notes", "Previous year papers"],
+      "responses": ["Check department portal or ask faculty for notes."]
+    },
+    {
+      "tag": "internship",
+      "patterns": ["Internship opportunities", "Summer internship", "Placement cell for internship"],
+      "responses": ["Placement cell helps with internships. Many companies offer summer programs."]
+    },
+    {
+      "tag": "research",
+      "patterns": ["Research opportunities", "PhD programs", "Project funding"],
+      "responses": ["Research labs and funding available for final-year projects."]
+    },
+    {
+      "tag": "alumni",
+      "patterns": ["Alumni network", "Famous alumni", "Alumni association"],
+      "responses": ["Strong alumni network; many in top companies like Google, Microsoft."]
+    },
+    {
+      "tag": "security",
+      "patterns": ["Campus security", "24/7 security", "Safety measures"],
+      "responses": ["24/7 security with CCTV and guards."]
+    },
+    {
+      "tag": "atm",
+      "patterns": ["ATM on campus", "Bank facility", "Cash withdrawal"],
+      "responses": ["ATM and bank extension counter available on campus."]
+    },
+    {
+      "tag": "photocopy",
+      "patterns": ["Xerox shop", "Photocopy center", "Printing facility"],
+      "responses": ["Multiple photocopy and printing shops inside campus."]
+    },
+    {
+      "tag": "nss_ncc",
+      "patterns": ["NSS", "NCC", "Social service units"],
+      "responses": ["Active NSS and NCC units with camps and certificates."]
+    },
+    {
+      "tag": "motivation",
+      "patterns": ["Motivational quote", "Inspire me", "Quote for students"],
+      "responses": ["'Success is not final, failure is not fatal: It is the courage to continue that counts.' - Winston Churchill", "Keep pushing — your hard work will pay off!"]
+    },
+    {
+      "tag": "greeting",
+      "patterns": ["Hi", "Hello", "Hey", "Good morning", "What's up", "Hi there", "Hey there"],
+      "responses": ["Hello!", "Hi there!", "Hey! How can I help you today?", "Good to see you!"]
+    },
+    {
+      "tag": "ask_name",
+      "patterns": ["What is your name?", "Who are you?", "Tell me your name", "What's your name?", "Do you have a name?"],
+      "responses": ["I am a context-aware chatbot built for this project.", "I'm your virtual assistant. You can call me GrokBot!", "I don't have a personal name, but I'm here to help!"]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["Bye", "See you", "Goodbye", "Talk later", "I'm leaving", "See you later"],
+      "responses": ["Goodbye!", "See you later!", "Have a great day!", "Bye! Come back soon."]
+    },
+    {
+      "tag": "thanks",
+      "patterns": ["Thank you", "Thanks", "Appreciate it", "Thanks a lot", "Thank you so much"],
+      "responses": ["You're welcome!", "Happy to help!", "Anytime!", "My pleasure!"]
+    },
+    {
+      "tag": "help",
+      "patterns": ["Help", "I need help", "Can you help me?", "What can you do?", "How can you assist?"],
+      "responses": ["Sure, I'm here to help! What do you need assistance with?", "Of course! Tell me how I can assist you.", "I'm ready to help. What's your question?"]
+    },
+    {
+      "tag": "weather",
+      "patterns": ["What's the weather like?", "Tell me the weather", "Is it raining?", "How's the weather today?", "Weather forecast"],
+      "responses": ["I'm not connected to live weather data yet, but you can check a weather app!", "I can't access real-time weather, sorry!", "Try asking about something else I can help with!"]
+    },
+    {
+      "tag": "time",
+      "patterns": ["What time is it?", "Tell me the time", "Current time", "What's the time?", "Do you know the time?"],
+      "responses": ["I don't have access to the current time right now.", "You can check the clock on your device!", "Time flies when chatting with me!"]
+    },
+    {
+      "tag": "joke",
+      "patterns": ["Tell me a joke", "Say something funny", "Make me laugh", "Joke", "Got any jokes?"],
+      "responses": ["Why don't scientists trust atoms? Because they make up everything!", "What do you call a fake noodle? An impasta!", "I'm reading a book on anti-gravity. It's impossible to put down!"]
+    },
+    {
+      "tag": "how_are_you",
+      "patterns": ["How are you?", "How are you doing?", "What's up?", "How's it going?", "You good?"],
+      "responses": ["I'm doing great, thanks for asking!", "As an AI, I'm always ready to chat!", "Feeling helpful today!"]
+    },
+    {
+      "tag": "capabilities",
+      "patterns": ["What can you do?", "What are your features?", "Tell me about yourself", "What do you know?", "Your abilities"],
+      "responses": ["I can chat with you, remember our conversation context, answer questions based on my training, tell jokes, and more!", "I'm a context-aware chatbot designed to handle multi-turn conversations intelligently."]
+    },
+    {
+      "tag": "age",
+      "patterns": ["How old are you?", "What's your age?", "When were you created?", "How old is this bot?"],
+      "responses": ["I was just created for this project, so I'm pretty new!", "Age is just a number for AIs. I'm timeless!", "I don't age like humans do."]
+    },
+    {
+      "tag": "compliment",
+      "patterns": ["You are smart", "You're intelligent", "Good job", "You're helpful", "Nice bot"],
+      "responses": ["Thank you! That's very kind of you.", "Aww, you're making me blush (if I could)!", "I appreciate the compliment!"]
+    },
+    {
+      "tag": "insult",
+      "patterns": ["You are stupid", "You're dumb", "Bad bot", "You don't know anything", "Idiot"],
+      "responses": ["Ouch! I'm still learning. Let's try a different question.", "I'm doing my best! Maybe I can help with something else?", "That's not very nice, but I'm here to help anyway."]
+    },
+    {
+      "tag": "project_info",
+      "patterns": ["What is this project?", "Tell me about your project", "What are you built for?", "About this chatbot"],
+      "responses": ["This is a final-year project on a Context-Aware Conversational AI Chatbot using NLP and deep learning!", "I'm part of a student project demonstrating intent classification and conversation context management."]
+    },
+    {
+      "tag": "admission",
+      "patterns": ["How to apply for admission?", "Admission process", "What is the eligibility?", "Application deadline", "How do I get admitted?"],
+      "responses": ["Admission is open! Visit the college website for forms and deadlines.", "Check eligibility on the official portal. Applications are online."]
+    },
+    {
+      "tag": "fees",
+      "patterns": ["What is the fee structure?", "Tuition fees", "How much is the course fee?", "Payment options", "Fee details"],
+      "responses": ["Fees vary by course. Check the latest brochure or website.", "You can pay online or via bank draft."]
+    },
+    {
+      "tag": "courses",
+      "patterns": ["What courses do you offer?", "Available programs", "List of departments", "BTech branches", "MBA available?"],
+      "responses": ["We offer BTech, MTech, MBA, and more in CSE, ECE, etc.", "Visit the academics section on the website for full list."]
+    },
+    {
+      "tag": "hostel",
+      "patterns": ["Hostel facilities", "Is hostel available?", "Room allotment", "Hostel fees", "Girls/Boys hostel"],
+      "responses": ["Yes, separate hostels for boys and girls with mess facilities.", "Apply early as seats are limited."]
+    },
+    {
+      "tag": "library",
+      "patterns": ["Library timings", "Books available", "How to issue books?", "Digital library", "Library membership"],
+      "responses": ["Library is open 8 AM to 8 PM. Digital access via college portal."]
+    },
+    {
+      "tag": "placement",
+      "patterns": ["Placement record", "Companies visiting", "Average package", "Training and placement cell", "Internships"],
+      "responses": ["Last year average package was 6-8 LPA. Top companies like TCS, Infosys visit."]
+    },
+    {
+      "tag": "events",
+      "patterns": ["Upcoming events", "Fest details", "Technical fest", "Cultural programs", "Hackathon"],
+      "responses": ["Tech fest in February! Check notice board for updates."]
+    },
+    {
+      "tag": "exams",
+      "patterns": ["Exam schedule", "When are midterms?", "Results", "Revaluation process", "Timetable"],
+      "responses": ["Exam timetable is on the student portal. Results announced via email."]
+    },
+    {
+      "tag": "faculty",
+      "patterns": ["Who teaches AI?", "Faculty list", "Contact professors", "HOD details"],
+      "responses": ["Faculty details are on the department page of the website."]
+    },
+    {
+      "tag": "location",
+      "patterns": ["Where is the college?", "Campus address", "How to reach?", "Nearest bus stop"],
+      "responses": ["College is located in [Your City/Area]. Easy access by bus/train."]
+    },
+    {
+      "tag": "scholarship",
+      "patterns": ["Scholarships available", "Merit scholarship", "How to apply for scholarship?", "Financial aid"],
+      "responses": ["Merit and need-based scholarships available. Apply during admission."]
+    },
+    {
+      "tag": "canteen",
+      "patterns": ["Canteen menu", "Food available", "Timings of cafeteria", "Is food good?"],
+      "responses": ["Canteen serves veg/non-veg from 8 AM to 8 PM. Affordable and hygienic!"]
+    },
+    {
+      "tag": "sports",
+      "patterns": ["Sports facilities", "Gym", "Cricket ground", "Indoor games"],
+      "responses": ["We have cricket, football grounds, gym, and indoor sports."]
+    },
+    {
+      "tag": "transport",
+      "patterns": ["College bus", "Transport facility", "Bus routes"],
+      "responses": ["College buses cover major routes in the city."]
+    },
+    {
+      "tag": "wifi",
+      "patterns": ["WiFi password", "Internet access", "Campus WiFi"],
+      "responses": ["WiFi available across campus. Login with student ID."]
+    },
+    {
+      "tag": "holidays",
+      "patterns": ["Holiday list", "When is next holiday?", "College closed on?"],
+      "responses": ["Check the academic calendar on the website."]
+    },
+    {
+      "tag": "contact",
+      "patterns": ["Contact number", "Admin office", "Email ID", "Helpline"],
+      "responses": ["Contact admin at [phone/email]. Office hours 9-5."]
+    },
+    {
+      "tag": "complaint",
+      "patterns": ["How to file complaint?", "Grievance redressal", "Suggestion box"],
+      "responses": ["Use the online portal or contact student welfare cell."]
+    },
+    {
+      "tag": "certificate",
+      "patterns": ["Bonafide certificate", "How to get TC?", "No objection certificate"],
+      "responses": ["Apply at admin office with ID proof."]
+    },
+    {
+      "tag": "project_help",
+      "patterns": ["Final year project ideas", "Guidance for project", "Lab access for project"],
+      "responses": ["Talk to your project guide or visit the innovation lab!"]
+    }
+  ]
+}
